@@ -14,7 +14,7 @@ function Fire() {
     setStats(namesList)  ;   // , wrap mat karein
   };
 
-  const addName = async () => {
+  const  addName = async () => {
     try {
       await addDoc(collection(db, "myUsers"), {
         name: "Zainab",
