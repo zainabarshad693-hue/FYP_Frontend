@@ -11,7 +11,7 @@ function Fire() {
       id: doc.id,
       ...doc.data()
     }));
-    setStats(namesList);   // seedha array set karein, wrap mat karein
+    setStats(namesList)  ;   // , wrap mat karein
   };
 
   const addName = async () => {
