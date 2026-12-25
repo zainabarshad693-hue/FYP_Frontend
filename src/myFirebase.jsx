@@ -14,11 +14,11 @@ function Fire() {
     setStats(namesList)  ;   // , wrap mat karein
   };
 
-  const  addName = async () => {
+  const addName = async () => {
     try {
       await addDoc(collection(db, "myUsers"), {
         name: "Zainab",
-        uniname: "RIUF",
+        uniname: "RIUF UNI",
         rollNo: "30320"
       });
       console.log("name added");
